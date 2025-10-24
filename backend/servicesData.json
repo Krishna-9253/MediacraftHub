@@ -1,0 +1,38 @@
+{
+  "services": [
+    {
+      "serviceType": "videoEditing",
+      "settings": {
+        "1min": 98,
+        "2min": 199,
+        "5min": 998,
+        "10min": 1500,
+        "30min": 3000
+      }
+    },
+    {
+      "serviceType": "voiceOver",
+      "settings": {
+        "durationPriceMap": {
+          "1min": 96,
+          "2min": 700,
+          "5min": 1000,
+          "10min": 1500,
+          "30min": 3000
+        }
+      }
+    },
+    {
+      "serviceType": "contentWriting",
+      "settings": {
+        "wordsPriceMap": {
+          "100": 97,
+          "200": 200,
+          "500": 500,
+          "1000": 1000,
+          "2000": 1500
+        }
+      }
+    }
+  ]
+}
